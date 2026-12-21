@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://printertools.app">
-    <img width="256" height="256" src="https://printertools.app/favicon.ico" alt="Printer Tools App Icon">
+    <img width="256" height="256" src="assets/app-icon.png" alt="Printer Tools App Icon">
   </a>
 </p>
 
