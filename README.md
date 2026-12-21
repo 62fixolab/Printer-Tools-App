@@ -123,7 +123,7 @@ The [`Press Pack`](Press%20Pack) folder contains official images in **20 languag
 | [`app-store/<lang>/`](Press%20Pack/app-store) | App Store images: `iphone/` (10, iPhone 6.7"), `ipad/` (10, iPad 12.9") and `watch/` (2, Apple Watch Ultra) |
 | [`google-play/<lang>/`](Press%20Pack/google-play) | 10 Google Play images |
 
-Download everything as a [ZIP file](https://github.com/62fixolab/Printer-Tools-App/archive/refs/heads/main.zip).
+Download everything from the [latest release](https://github.com/62fixolab/Printer-Tools-App/releases/latest).
 
 ---
 
